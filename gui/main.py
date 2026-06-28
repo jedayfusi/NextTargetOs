@@ -3,22 +3,17 @@ import tkinter as tk
 from gui.sidebar import Sidebar
 from gui.dashboard import Dashboard
 
-janela = tk.Tk()
 
-janela.title("Next Target Control Center")
+def iniciar():
 
-janela.geometry("1000x600")
+    janela = tk.Tk()
 
-janela.configure(bg="#2B2B2B")
+    janela.title("Next Target OS v0.1")
 
-# -------- Sidebar --------
+    janela.geometry("1000x600")
 
-sidebar = Sidebar(janela)
-sidebar.pack(side="left", fill="y")
+    Sidebar(janela).pack(side="left", fill="y")
 
-# -------- Dashboard --------
+    Dashboard(janela).pack(side="right", fill="both", expand=True)
 
-dashboard = Dashboard(janela)
-dashboard.pack(side="right", fill="both", expand=True)
-
-janela.mainloop()
+    janela.mainloop()
