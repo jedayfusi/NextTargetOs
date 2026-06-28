@@ -1,12 +1,23 @@
 # Next Target OS
 
-Sistema Operacional desenvolvido pela Next Target Informática.
+Sistema Operacional desenvolvido pela Next Target Informática para administração de servidores Linux.
 
-Objetivo:
-Transformar computadores antigos em servidores profissionais para automação comercial.
+## Recursos
+
+- Dashboard
+- Monitor de CPU
+- Monitor de RAM
+- Monitor de Disco
+- Docker
+- SQL Server
+- PostgreSQL
+- XMenu
+- TOTVS Chef
+- Backup
+- Plugins
 
 ## Desenvolvedor
-Next Target Informática
 
-## Status
-🚧 Em desenvolvimento
+Felipe Varela
+
+Next Target Informática
